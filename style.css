@@ -1,0 +1,126 @@
+*{
+    box-sizing:border-box;
+    font-family:Inter, Arial, sans-serif
+}
+body{
+    display:flex;
+    min-height:100vh;
+    align-items:center;
+    justify-content:center;
+    background:#f4f7fb;
+    margin:0;
+    padding:20px
+}
+.container{
+    width:360px;
+    background:#fff;
+    padding:18px;
+    border-radius:8px;
+    box-shadow:0 6px 18px rgba(15,15,15,0.08)
+}
+h2{
+    text-align:center;
+    margin:0 0 12px
+}
+.balance-card{
+    text-align:center;
+    padding:10px;
+    border-radius:6px;
+    background:#fafbfd;
+    margin-bottom:12px
+}
+.balance-card h1{
+    margin:6px 0 8px;
+    font-size:28px
+}
+.inc-exp{
+    display:flex;
+    justify-content:space-between
+}
+.inc-exp div{
+    width:48%;
+    text-align:center
+}
+.money{
+    font-weight:700
+}
+.plus{
+    color:#2ecc71
+}
+.minus{
+    color:#e74c3c
+}
+.form-control{
+    margin-bottom:10px
+}
+.form-control label{
+    display:block;
+    margin-bottom:6px;
+    font-size:13px;
+    color:#333;
+}
+.form-control input, .form-control select{
+    width:100%;
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #ddd
+}
+#add-btn{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    background:#0e76ff;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer
+}
+#add-btn:active{
+    transform:translateY(1px)
+}
+.list{
+    list-style:none;
+    padding:0;
+    margin:10px 0 12px;
+    max-height:200px;
+    overflow:auto
+}
+.transaction{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #f0f0f0;
+    margin-bottom:8px;
+    background:#fff
+}
+.transaction .description{
+    flex:1;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    margin-right:8px
+}
+.transaction .amount{
+    min-width:120px;
+    text-align:right;
+    font-weight:700
+}
+.delete-btn{
+    margin-left:10px;
+    background:#ff6b6b;
+    border:none;
+    color:#fff;
+    padding:4px 8px;
+    border-radius:6px;
+    cursor:pointer
+}
+.clear{
+    width:100%;
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #ddd;
+    background:#fff;
+    cursor:pointer
+}
